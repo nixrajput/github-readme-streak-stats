@@ -1,4 +1,4 @@
-FROM mcr.microsoft.com/devcontainers/php:3-8.5-trixie@sha256:8f7f26e7d2d8945d77e6e57b97ef1691ae5432195c92d6c45d30bf57295de424
+FROM mcr.microsoft.com/devcontainers/php:8.5-trixie@sha256:d97527358866dc51c034031fb257bbfb1a3a8b86047c498ad72118a2b2c30177
 
 ADD first-run-notice.txt /usr/local/etc/vscode-dev-containers/first-run-notice.txt
 
