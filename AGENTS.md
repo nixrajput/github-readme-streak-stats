@@ -11,7 +11,7 @@ Most of the code is by Jonah Lawrence and other contributors of [DenverCoder1/gi
 1. Keep every license text, copyright line and credit to the original authors, in `LICENSE`, the README, the demo and the code.
 2. A merge into `main` deploys to production. A broken deploy breaks the profile page.
 3. A card must look the same after an update. If a change is not meant to change the cards, compare the SVG text from before and after.
-4. Sync from the branch `vercel` of the original repo, not from its `main`. Only `vercel` has `vercel.json` and `api/`.
+4. Sync from the branch `vercel` of the original repo, not from its `main`. Only `vercel` has the folder `api/` that Vercel serves.
 5. Vercel makes one function of each PHP file under `api/`, and a deployment has a limit for them. So `.vercelignore` leaves out `api/demo/`. If you add a library file to `api/`, add its name to the 404 rule in `vercel.json` too.
 6. Escape every text from the URL or from GitHub before it goes into the SVG. Use `escapeXml` from `api/card.php`.
 7. Errors and the landing page have a cache time of 5 minutes. Cards have 24 hours. Never give an error the long cache time.
@@ -33,7 +33,7 @@ composer lint
 ```
 
 - CI runs the tests only.
-- 5 tests in `tests/StatsTest.php` call GitHub's API and need a token in `TOKEN`. Without it, they fail. Never write a token into a file that Git tracks.
+- 5 tests in `tests/StatsTest.php` call GitHub's API and need a token in `TOKEN`. Without it, that file stops the whole run before the first test. Never write a token into a file that Git tracks.
 - `composer lint` reports 3 old files: `README.md`, `api/index.php` and `api/demo/index.php`. Do not add new ones.
 
 ## CI
