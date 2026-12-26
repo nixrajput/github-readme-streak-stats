@@ -33,12 +33,9 @@
   - [Contributing](#contributing)
   - [Contributors](#contributors)
   - [License](#license)
-  - [Support the project](#support-the-project)
   - [Connect](#connect)
 
-Self-hosted service behind the streak card on [nixrajput's profile README](https://github.com/nixrajput).
-Runs on our own Vercel deployment and our own GitHub token, so the card does not depend on a
-shared public instance or compete for its rate limit.
+Self-hosted service behind the streak card on [nixrajput's profile README](https://github.com/nixrajput). Runs on our own Vercel deployment and our own GitHub token, so the card does not depend on a shared public instance or compete for its rate limit.
 
 **Endpoint:** `https://github-readme-streak-stats.nixrajput.com`
 
@@ -48,8 +45,7 @@ shared public instance or compete for its rate limit.
 [![GitHub Streak](https://github-readme-streak-stats.nixrajput.com?user=nixrajput)](https://github.com/nixrajput/github-readme-streak-stats)
 ```
 
-Theme-aware embedding, which is what the profile README uses. The `#gh-dark-mode-only`
-fragment is deprecated and no longer switches images, so use `<picture>`:
+Theme-aware embedding, which is what the profile README uses. The `#gh-dark-mode-only` fragment is deprecated and no longer switches images, so use `<picture>`:
 
 ```html
 <picture>
@@ -179,10 +175,7 @@ Run the test suite with `composer test`.
 
 ## 🚀 Deployment
 
-Deployed to Vercel from this repo's `main` branch. `vercel.json` routes every request
-to `api/index.php` on the `vercel-php` runtime. The other files under `api/` are libraries
-it includes, not endpoints, so they are routed to the 404 page rather than left reachable
-as empty responses. A sync that adds a library file needs adding to that rule.
+Deployed to Vercel from this repo's `main` branch. `vercel.json` routes every request to `api/index.php` on the `vercel-php` runtime. The other files under `api/` are libraries it includes, not endpoints, so they are routed to the 404 page rather than left reachable as empty responses. A sync that adds a library file needs adding to that rule.
 
 | Environment variable | Purpose |
 | :------------------- | :------ |
@@ -191,9 +184,7 @@ as empty responses. A sync that adds a library file needs adding to that rule.
 | `DISABLE_CACHE`      | Set to `true` to bypass the response cache. Leave unset; disabling it invites rate limits. |
 
 > [!IMPORTANT]
-> Set a long expiry on the PAT. An expired token is the single most common cause of this
-> card breaking, and it fails as a rendered "Failed to retrieve contributions" SVG rather
-> than an obvious error.
+> Set a long expiry on the PAT. An expired token is the single most common cause of this card breaking, and it fails as a rendered "Failed to retrieve contributions" SVG rather than an obvious error.
 
 ## Contributing
 
@@ -211,29 +202,7 @@ Thanks to everyone who has contributed to github-readme-streak-stats.
 
 Licensed under the **MIT** license - see [LICENSE](LICENSE).
 
-Derived from [DenverCoder1/github-readme-streak-stats](https://github.com/DenverCoder1/github-readme-streak-stats) by Jonah Lawrence, used under the MIT License. The original
-copyright notice is retained in [LICENSE](LICENSE). This repository is an independent
-deployment and is not affiliated with or endorsed by the original author.
-
-## Support the project
-
-<div align="center">
-
-github-readme-streak-stats is MIT licensed and free to use, always. If it earns a place on your profile, sponsorship is welcome.
-
-<br />
-
-<a href="https://github.com/sponsors/nixrajput">
-  <img src="https://img.shields.io/badge/Sponsor_on_GitHub-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="GitHub Sponsors" />
-</a>
-<a href="https://ko-fi.com/nixrajput">
-  <img src="https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white" alt="Ko-fi" />
-</a>
-<a href="https://www.buymeacoffee.com/nixrajput">
-  <img src="https://img.shields.io/badge/Buy_Me_a_Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy Me a Coffee" />
-</a>
-
-</div>
+Derived from [DenverCoder1/github-readme-streak-stats](https://github.com/DenverCoder1/github-readme-streak-stats) by Jonah Lawrence, used under the MIT License. The original copyright notice is retained in [LICENSE](LICENSE). This repository is an independent deployment and is not affiliated with or endorsed by the original author.
 
 ## Connect
 

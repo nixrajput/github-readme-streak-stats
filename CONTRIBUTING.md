@@ -110,8 +110,7 @@ Below you will find the process and workflow used to review and merge your chang
 
 ### Step 1 : Fork the Project
 
-- Fork this repository. This will create a copy of this repository on your GitHub profile.
-  Keep a reference to the original project in the `upstream` remote.
+- Fork this repository. This will create a copy of this repository on your GitHub profile. Keep a reference to the original project in the `upstream` remote.
 
 ```bash
 git clone https://github.com/<your-username>/github-readme-streak-stats.git
