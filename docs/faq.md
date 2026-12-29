@@ -6,7 +6,7 @@ A profile readme appears on your profile page when you create a repository with 
 
 ## How do I include GitHub Readme Streak Stats in my Readme?
 
-Markdown files on GitHub support embedded images using Markdown or HTML. You can customize your Streak Stats image on the [demo site](https://github-readme-streak-stats.nixrajput.com/demo/) and use the image source in either of the following ways:
+Markdown files on GitHub support embedded images using Markdown or HTML. You can customize your Streak Stats image with [URL parameters](/README.md#-options). [Our start page](https://github-readme-streak-stats.nixrajput.com/) shows an example card and the main parameters. Use the image source in either of the following ways:
 
 ### Markdown
 

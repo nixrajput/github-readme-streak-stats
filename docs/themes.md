@@ -2,7 +2,7 @@
 
 To enable a theme, append `&theme=` followed by the theme name to the end of your url.
 
-You can also try out and customize these themes on the [Demo Site](https://github-readme-streak-stats.nixrajput.com/demo/)!
+[Our start page](https://github-readme-streak-stats.nixrajput.com/) shows an example card and the main parameters.
 
 Note: Theme names provided are case-insensitive and any use of underscores will be treated the same as hyphens.
 
@@ -177,8 +177,8 @@ Note: Theme names provided are case-insensitive and any use of underscores will 
 
 ### Can't find the theme you like?
 
-You can now customize your stats card with the interactive [Demo Site](https://github-readme-streak-stats.nixrajput.com/demo/) or by customizing the [url parameters](/README.md#-options).
+You can customize your stats card with the [url parameters](/README.md#-options). [Our start page](https://github-readme-streak-stats.nixrajput.com/) shows an example card and the main parameters.
 
 If you would like to share your theme with others, feel free to open an issue/pull request!
 
-Note: When submitting a new theme, make sure the name is all lowercase. Hyphens are allowed between words, but there should be no underscores. On the demo site, you can export a list of colors from the advanced section by clicking "Export to PHP".
+Note: When submitting a new theme, make sure the name is all lowercase. Hyphens are allowed between words, but there should be no underscores.
