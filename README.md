@@ -221,5 +221,6 @@ Derived from [DenverCoder1/github-readme-streak-stats](https://github.com/Denver
 
 [repo]: https://github.com/nixrajput/github-readme-streak-stats
 [issues]: https://github.com/nixrajput/github-readme-streak-stats/issues
-[pulls]: https://github.com/nixrajput/github-readme-streak-stats/pulls[contributors]: https://github.com/nixrajput/github-readme-streak-stats/graphs/contributors
+[pulls]: https://github.com/nixrajput/github-readme-streak-stats/pulls
+[contributors]: https://github.com/nixrajput/github-readme-streak-stats/graphs/contributors
 [license]: https://github.com/nixrajput/github-readme-streak-stats/blob/main/LICENSE
