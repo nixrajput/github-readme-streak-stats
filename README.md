@@ -27,7 +27,7 @@
   - [Contents](#contents)
   - [Usage](#usage)
   - [🔧 Options](#-options)
-  - [ℹ️ How these stats are calculated](#-how-these-stats-are-calculated)
+  - [ℹ️ How these stats are calculated](#ℹ️-how-these-stats-are-calculated)
   - [🛠 Local development](#-local-development)
   - [🚀 Deployment](#-deployment)
   - [Contributing](#contributing)
@@ -188,7 +188,7 @@ Deployed to Vercel from this repo's `main` branch. `vercel.json` routes every re
 
 ## Contributing
 
-Contributions are welcome. Fork, branch, and open a PR. Bugs and ideas go to [Issues][issues]; questions to [Discussions][discussions].
+Contributions are welcome. Fork, branch, and open a PR. Bugs, ideas and questions go to [Issues][issues].
 
 ## Contributors
 
@@ -221,7 +221,5 @@ Derived from [DenverCoder1/github-readme-streak-stats](https://github.com/Denver
 
 [repo]: https://github.com/nixrajput/github-readme-streak-stats
 [issues]: https://github.com/nixrajput/github-readme-streak-stats/issues
-[pulls]: https://github.com/nixrajput/github-readme-streak-stats/pulls
-[discussions]: https://github.com/nixrajput/github-readme-streak-stats/issues
-[contributors]: https://github.com/nixrajput/github-readme-streak-stats/graphs/contributors
+[pulls]: https://github.com/nixrajput/github-readme-streak-stats/pulls[contributors]: https://github.com/nixrajput/github-readme-streak-stats/graphs/contributors
 [license]: https://github.com/nixrajput/github-readme-streak-stats/blob/main/LICENSE
